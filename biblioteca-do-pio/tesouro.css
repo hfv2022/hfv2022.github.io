@@ -1,0 +1,16 @@
+/* Biblioteca do Pio — «Meu tesouro no céu» (2026-12-29)
+   Só carrega nas páginas tesouro/ e rezar/; não altera o resto do site. */
+.tesouro-caixa{text-align:center;background:#fffdf4;border:2px solid #ecd9a0;border-radius:16px;padding:1.1rem 1rem .6rem;margin:1.2rem auto;max-width:520px}
+.tesouro-svg{width:100%;max-width:380px;height:auto}
+.tesouro-contagens{font-weight:bold;color:#123a63;font-size:1.08rem;margin:.4rem 0 .2rem}
+.tesouro-marco{color:#7a5b12;font-style:italic;margin:.2rem 0 .5rem}
+.tesouro-pendentes{margin:.2rem 0 .6rem}
+.tesouro-aviso{background:#fdf6e0;border:1px solid #ecd9a0;border-radius:12px;padding:.9rem 1.1rem;margin:1.1rem 0}
+.tesouro-aviso p{margin:.35rem 0}
+@keyframes tesouro-cai{0%{transform:translateY(-46px);opacity:0}60%{opacity:1}100%{transform:translateY(0);opacity:1}}
+.tesouro-item.tesouro-cai{animation:tesouro-cai .9s ease-out}
+@keyframes tesouro-brilha{0%{box-shadow:0 0 0 0 rgba(244,197,66,0)}35%{box-shadow:0 0 34px 6px rgba(244,197,66,.55)}100%{box-shadow:0 0 0 0 rgba(244,197,66,0)}}
+.tesouro-caixa.tesouro-brilha{animation:tesouro-brilha 1.6s ease-out}
+@media (prefers-reduced-motion:reduce){
+  .tesouro-item.tesouro-cai,.tesouro-caixa.tesouro-brilha{animation:none}
+}

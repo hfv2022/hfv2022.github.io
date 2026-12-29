@@ -703,6 +703,7 @@ document.addEventListener("DOMContentLoaded",function(){
           var todas=lerPromessas();
           todas.forEach(function(q){if(q.id===p.id){q.estado="cumprida";q.dataCumprida=hojeISO();}});
           guardarPromessas(todas);desenharPromessas();
+          if(window.PioTesouro)PioTesouro.atualizar("acao");
           var ob=$("rezar-promessas-obrigado");if(ob)ob.textContent=uiA.obrigado;
         });
         botoes.appendChild(bCumprida);
@@ -867,6 +868,7 @@ document.addEventListener("DOMContentLoaded",function(){
       localStorage.setItem("pio-rezar-ultimo",new Date().toISOString().slice(0,10));
     }catch(e){}
     mostrarContador();
+    if(window.PioTesouro)PioTesouro.atualizar("oracao");
     var fimPromessa=$("rezar-fim-promessa");
     if(fimPromessa){
       var acaoFim=promessaDestaSessao?acaoPorId(promessaDestaSessao.acaoId):null;
