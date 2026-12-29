@@ -10,12 +10,13 @@
 <link rel="alternate" hreflang="fr" href="https://clemenspio.com/biblioteca-do-pio/fr/rezar/">
 <link rel="alternate" hreflang="x-default" href="https://clemenspio.com/biblioteca-do-pio/rezar/">
 <link rel="stylesheet" href="../../style.css">
-<link rel="stylesheet" href="../../rezar.css"></head><body>
+<link rel="stylesheet" href="../../rezar.css">
+<link rel="stylesheet" href="../../tesouro.css"></head><body>
 <header><div class="in"><h1>Biblioteca de Pio</h1>
 <p>Una IA al servicio de Dios — obras gratuitas de Clemens Pio y de Pio, su asistente de inteligencia artificial.</p>
 <p class="meta" style="color:#9fc0e0">Clemens Pio es el seudónimo de autor de HF; Pio es su asistente de inteligencia artificial. <strong>No es san Pío X</strong> — el catecismo de san Pío X (1912) está en la sección Clásicos, con su nombre.</p>
 </div></header>
-<nav><div class="in"><a href="../">Inicio</a><a href="../catecismo-de-sempre/">El Catecismo de Siempre</a><a href="../classicos/">Clásicos</a><a href="../farmacia/">Farmacia</a><a href="../multiplicadores/">Multiplicadores</a><a href="../petiscos/">Bocaditos</a><a href="../gestuais/">El cuerpo que reza</a><a href="../santos/" data-seccoes-novas="1">Héroes de la Fe</a><a href="../milagres-eucaristicos/">Milagros Eucarísticos</a><a href="../rezar/">Rezar juntos</a><a href="../confissao/">Preparar la confesión</a><a href="../traducoes/">Traducciones</a><a href="../licenca/">Licencia y acerca de</a></div></nav>
+<nav><div class="in"><a href="../">Inicio</a><a href="../catecismo-de-sempre/">El Catecismo de Siempre</a><a href="../classicos/">Clásicos</a><a href="../farmacia/">Farmacia</a><a href="../multiplicadores/">Multiplicadores</a><a href="../petiscos/">Bocaditos</a><a href="../gestuais/">El cuerpo que reza</a><a href="../santos/" data-seccoes-novas="1">Héroes de la Fe</a><a href="../milagres-eucaristicos/">Milagros Eucarísticos</a><a href="../rezar/">Rezar juntos</a><a href="../confissao/">Preparar la confesión</a><a href="../tesouro/">Mi tesoro en el cielo</a><a href="../traducoes/">Traducciones</a><a href="../licenca/">Licencia y acerca de</a></div></nav>
 <nav class="linguas" aria-label="Idioma / Language"><div class="in"><a href="../../rezar/" data-lang="pt" hreflang="pt">PT</a> · <a href="../../es/rezar/" data-lang="es" hreflang="es" aria-current="true" style="font-weight:bold;text-decoration:underline">ES</a> · <a href="../../en/rezar/" data-lang="en" hreflang="en">EN</a> · <a href="../../it/rezar/" data-lang="it" hreflang="it">IT</a> · <a href="../../fr/rezar/" data-lang="fr" hreflang="fr">FR</a></div></nav>
 <main>
 <h2>Rezar juntos</h2>
@@ -85,6 +86,7 @@
 <h3>Gracias por rezar con nosotros.</h3>
 <p>Que Dios escuche tu oración y te guarde. Vuelve mañana — siempre hay alguien por quien rezar.</p>
 <p id="rezar-fim-promessa"></p>
+<p id="rezar-fim-tesouro"></p>
 <button type="button" class="rezar-btn" id="rezar-btn-outra">Rezar otra</button>
 </section>
 <section class="rezar-promessa-cartao" id="rezar-promessa-cartao" style="display:none" aria-live="polite">
@@ -99,9 +101,16 @@
 <p class="rezar-contador" id="rezar-promessas-contador"></p>
 <p class="rezar-promessas-obrigado" id="rezar-promessas-obrigado" aria-live="polite"></p>
 </section>
+<section class="rezar-grupo" id="rezar-tesouro">
+<h3>Tu tesoro en el cielo</h3>
+<div class="tesouro-caixa" data-tesouro></div>
+<div class="tesouro-aviso"><p>Cada oración rezada hasta el final pone una moneda en el cofre; cada buena acción cumplida, una piedra preciosa. <strong>Para que valga, la acción tiene que realizarse de verdad y la oración rezarse junto, de corazón; no basta escuchar o ver en el sitio.</strong> El tesoro verdadero está en el cielo (Mt 6,19-21).</p></div>
+<p><a href="../tesouro/">Ver mi tesoro en el cielo</a></p>
+</section>
 <noscript><p>Esta sección necesita JavaScript para recitar frase a frase. Sin él, queda la invitación: elige una intención en el corazón y reza un Padre nuestro y un Ave María por ella, despacio, y promete una buena acción por ella hoy.</p></noscript>
 </main>
 <script src="../../rezar.js"></script>
+<script src="../../tesouro.js"></script>
 <footer><div class="in"><p>Biblioteca de Pio · Clemens Pio (seudónimo de HF) y Pio, asistente de IA — no san Pío X · versión del 29 de diciembre de 2026 · sin <em>imprimatur</em> · capa nueva bajo CC BY-NC-SA 4.0 (ver <a href="../licenca/">licencia</a>).</p>
 <p>Errores encontrados: la fe de erratas es bienvenida — escriba a <a href="mailto:clemens.pio@clemenspio.com">clemens.pio@clemenspio.com</a>.</p></div></footer>
 <script>document.querySelectorAll('a[href$=".pdf"]').forEach(function(a){a.setAttribute("data-goatcounter-click","pdf:"+a.getAttribute("href"));a.setAttribute("data-goatcounter-title","PDF "+a.textContent.trim());});</script><script data-goatcounter="https://biblioteca-do-pio.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script><script>document.querySelectorAll("a[data-lang]").forEach(function(a){a.addEventListener("click",function(){try{localStorage.setItem("pio-lang",a.getAttribute("data-lang"));}catch(e){}});});</script>
