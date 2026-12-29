@@ -1,0 +1,28 @@
+/* Catecismos — rascunho local 2026-12-29. Leve, sem fontes externas, legível no celular. */
+:root{--azul:#144a7a;--azul2:#2a7ab8;--fundo:#f4f8fb;--cartao:#fff;--texto:#1c2b36;--muted:#5a6b76;--borda:#cfe0ec;--aviso:#fff7e0;--aviso-b:#e3c15a}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--fundo);color:var(--texto);line-height:1.55;font-size:17px}
+header{background:linear-gradient(135deg,var(--azul),var(--azul2));color:#fff;padding:1.4rem 1rem 1.1rem}
+header .wrap,main,footer .wrap{max-width:44rem;margin:0 auto}
+header p{margin:.25rem 0 0;opacity:.92}
+h1{margin:0;font-size:1.65rem;line-height:1.25}
+h2{color:var(--azul);font-size:1.2rem;margin:1.6rem 0 .5rem}
+main{padding:1rem}
+a{color:var(--azul)}
+nav.trilha{font-size:.92rem;margin-bottom:1rem}
+.cartao{background:var(--cartao);border:1px solid var(--borda);border-radius:.7rem;padding:1rem;margin:0 0 1rem}
+.cartao h2,.cartao h3{margin-top:0}
+.estado{display:inline-block;font-size:.85rem;font-weight:700;border-radius:999px;padding:.15rem .6rem;background:#e2f0e6;color:#205c33}
+.estado.curso{background:var(--aviso);color:#6b5410}
+.subtitulo{font-weight:600;color:var(--azul)}
+.aviso{background:var(--aviso);border:1px solid var(--aviso-b);border-radius:.7rem;padding:.8rem 1rem;margin:0 0 1rem}
+.botao{display:block;text-align:center;background:var(--azul);color:#fff;text-decoration:none;font-weight:700;border-radius:.6rem;padding:.8rem 1rem;margin:.6rem 0}
+.botao.secundario{background:#fff;color:var(--azul);border:2px solid var(--azul)}
+.placeholder{opacity:.75}
+.nota{color:var(--muted);font-size:.93rem}
+table{width:100%;border-collapse:collapse;background:#fff}
+th,td{border:1px solid var(--borda);padding:.5rem;text-align:left;vertical-align:top}
+th{background:#e8f1f8;color:var(--azul)}
+footer{border-top:1px solid var(--borda);padding:1rem;color:var(--muted);font-size:.93rem}
+ul{padding-left:1.25rem}
+@media(min-width:36rem){.botao{display:inline-block;margin-right:.5rem}}
