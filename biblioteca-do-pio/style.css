@@ -1,0 +1,15 @@
+*{box-sizing:border-box}body{font-family:Georgia,'Times New Roman',serif;margin:0;color:#1c2b3a;background:#f4f7fb;line-height:1.55}
+header{background:#123a63;color:#fff;padding:1.4rem 1rem 1.1rem}header .in,main,footer .in{max-width:860px;margin:auto}
+header h1{margin:0;font-size:1.9rem}header p{margin:.3rem 0 0;color:#cfe2f5}
+nav{background:#1d5c99;padding:.45rem 1rem}nav .in{max-width:860px;margin:auto}
+nav a{color:#fff;text-decoration:none;margin-right:.9rem;font-size:.95rem;white-space:nowrap}
+nav a:hover{text-decoration:underline}
+main{padding:1rem}h2{color:#123a63;border-bottom:2px solid #b9d2ea;padding-bottom:.25rem;margin-top:1.8rem}
+.aviso{background:#fff3d6;border:1px solid #d9a441;border-radius:8px;padding:.7rem .9rem;margin:1rem 0}
+.cartao{background:#fff;border:1px solid #cfdeee;border-radius:10px;padding:.85rem 1rem;margin:.6rem 0}
+.cartao h3{margin:.1rem 0 .3rem;color:#123a63}.cartao p{margin:.25rem 0}
+a.pdf{display:inline-block;background:#1d5c99;color:#fff;text-decoration:none;border-radius:6px;padding:.35rem .8rem;margin:.35rem .4rem 0 0;font-size:.95rem}
+a.pdf:hover{background:#123a63}.meta{color:#5a7186;font-size:.88rem}
+footer{background:#123a63;color:#cfe2f5;padding:1rem;margin-top:2rem;font-size:.92rem}
+footer a{color:#fff}img.gesto{max-width:150px;width:44%;margin:.3rem;border:1px solid #cfdeee;border-radius:8px;background:#fff}
+@media(max-width:600px){header h1{font-size:1.5rem}nav a{margin-right:.6rem;font-size:.88rem}}

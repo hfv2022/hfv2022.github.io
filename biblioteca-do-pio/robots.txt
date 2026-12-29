@@ -1,0 +1,3 @@
+# Biblioteca do Pio — NÃO PUBLICAR sem ordem de HF.
+User-agent: *
+Disallow: /
