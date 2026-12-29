@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pregare insieme — Biblioteca di Pio</title>
+<meta name="description" content="Scegli un'intenzione — anime del purgatorio, intenzioni del Santo Padre, diffusione della fede, una persona cara — e una preghiera, dal Padre nostro al Rosario, prega frase per frase, con la voce se vuoi, e prometti una buona azione. Nulla esce dal tuo apparecchio.">
+<link rel="alternate" hreflang="pt" href="https://clemenspio.com/biblioteca-do-pio/rezar/">
+<link rel="alternate" hreflang="es" href="https://clemenspio.com/biblioteca-do-pio/es/rezar/">
+<link rel="alternate" hreflang="en" href="https://clemenspio.com/biblioteca-do-pio/en/rezar/">
+<link rel="alternate" hreflang="it" href="https://clemenspio.com/biblioteca-do-pio/it/rezar/">
+<link rel="alternate" hreflang="fr" href="https://clemenspio.com/biblioteca-do-pio/fr/rezar/">
+<link rel="alternate" hreflang="x-default" href="https://clemenspio.com/biblioteca-do-pio/rezar/">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../rezar.css">
+<link rel="stylesheet" href="../../tesouro.css"></head><body>
+<header><div class="in"><h1>Biblioteca di Pio</h1>
+<p>Un'IA al servizio di Dio — opere gratuite di Clemens Pio e di Pio, il suo assistente di intelligenza artificiale.</p>
+<p class="meta" style="color:#9fc0e0">Clemens Pio è lo pseudonimo d'autore di HF; Pio è il suo assistente di intelligenza artificiale. <strong>Non è san Pio X</strong> — il catechismo di san Pio X (1912) è nella sezione Classici, con il suo nome.</p>
+</div></header>
+<nav><div class="in"><a href="../">Inizio</a><a href="../catecismo-de-sempre/">Il Catechismo di Sempre</a><a href="../classicos/">Classici</a><a href="../farmacia/">Farmacia</a><a href="../multiplicadores/">Moltiplicatori</a><a href="../petiscos/">Bocconcini</a><a href="../gestuais/">Il corpo che prega</a><a href="../santos/" data-seccoes-novas="1">Eroi della Fede</a><a href="../milagres-eucaristicos/">Miracoli Eucaristici</a><a href="../rezar/">Pregare insieme</a><a href="../confissao/">Preparare la confessione</a><a href="../tesouro/">Il mio tesoro in cielo</a><a href="../traducoes/">Traduzioni</a><a href="../licenca/">Licenza e chi siamo</a></div></nav>
+<nav class="linguas" aria-label="Idioma / Language"><div class="in"><a href="../../rezar/" data-lang="pt" hreflang="pt">PT</a> · <a href="../../es/rezar/" data-lang="es" hreflang="es">ES</a> · <a href="../../en/rezar/" data-lang="en" hreflang="en">EN</a> · <a href="../../it/rezar/" data-lang="it" hreflang="it" aria-current="true" style="font-weight:bold;text-decoration:underline">IT</a> · <a href="../../fr/rezar/" data-lang="fr" hreflang="fr">FR</a></div></nav>
+<main>
+<h2>Pregare insieme</h2>
+<div class="rezar-intro">
+<img src="../../pio-crucifixo-escapulario.webp" alt="Pio, pupazzo di peluche, con un crocifisso in mano e lo scapolare della Madonna del Carmine al collo">
+<div class="txt">
+<p>Qui non si legge della preghiera: <strong>si prega</strong>. Scegli per chi offri — le anime del purgatorio, le intenzioni del Santo Padre, la diffusione della fede nel mondo, una persona cara per nome — scegli la preghiera, dal Padre nostro al Rosario intero, e io recito con te, frase per frase, senza fretta.</p>
+<p>È un'offerta piccola e gioiosa: una preghiera alla volta, per qualcuno, e, se vuoi, una buona azione promessa ad accompagnarla. Alla fine, torna domani — c'è sempre qualcuno per cui pregare.</p>
+</div>
+</div>
+<p class="rezar-privacidade"><strong>Privacy semplice:</strong> tutto gira nel tuo browser. Il nome della persona cara e l'intenzione che scrivi restano solo sul tuo apparecchio — nulla viene inviato fuori, non c'è account né nuovi cookie. Anche il contatore delle preghiere e le promesse di buone azioni sono solo locali.</p>
+<div class="rezar-grupo"><h3>1. Per chi offri questa preghiera?</h3>
+<div class="rezar-opcoes" id="rezar-intencoes"></div>
+<div class="rezar-campo" id="rezar-campo-nome" style="display:none">
+<label for="rezar-nome">Nome della persona cara</label>
+<input type="text" id="rezar-nome" maxlength="80" placeholder="es.: mia madre, Giovanni, la vicina malata…" autocomplete="off">
+</div>
+<div class="rezar-campo" id="rezar-campo-texto" style="display:none">
+<label for="rezar-texto">La tua intenzione, con le tue parole</label>
+<input type="text" id="rezar-texto" maxlength="140" placeholder="es.: per l'esame di domani, per la casa nuova…" autocomplete="off">
+</div>
+</div>
+<div class="rezar-grupo"><h3>2. Quale preghiera vuoi recitare?</h3>
+<div class="rezar-opcoes" id="rezar-oracoes"></div>
+<p class="meta" id="rezar-terco-hoje"></p>
+</div>
+<div class="rezar-grupo"><h3>3. E una buona azione promessa? (facoltativo)</h3>
+<p>La preghiera con le mani: scegli un'opera di misericordia in un gesto concreto di oggi e promettila per la stessa intenzione. Può accompagnare la preghiera o andare da sola, e se un giorno manca, si rinnova senza vergogna: ricominciare è anche misericordia.</p>
+<div id="rezar-acoes"></div>
+<p><button type="button" class="rezar-btn" id="rezar-btn-prometer">Promettere questa buona azione</button></p>
+<p class="meta" id="rezar-prometer-nota">La promessa resta salvata solo su questo apparecchio, in «Le mie promesse», qui sotto. Se scegli una buona azione e premi Pregare, resta promessa anche lei.</p>
+</div>
+<div class="rezar-linha">
+<label><input type="checkbox" id="rezar-voz"> Ascoltare la voce che recita</label>
+<label>Lingua della preghiera <select id="rezar-lingua-oracao">
+<option value="pagina">Quella di questa pagina</option>
+<option value="la">Latino</option>
+</select></label>
+<label>Ritmo <select id="rezar-ritmo">
+<option value="calmo">Molto calmo</option>
+<option value="normal" selected>Calmo</option>
+<option value="rapido">Un po' più veloce</option>
+</select></label>
+</div>
+<p class="meta">La voce è quella del tuo browser; se non ha una voce in questa lingua (o in latino), preghiamo solo con il testo, a ritmo calmo.</p>
+<p><button type="button" class="rezar-btn rezar-principal" id="rezar-btn-rezar">Pregare</button></p>
+<p class="rezar-contador" id="rezar-contador"></p>
+<section class="rezar-palco" id="rezar-palco" style="display:none" aria-live="polite">
+<p class="rezar-oferecimento" id="rezar-oferecimento"></p>
+<p class="rezar-convite">Prega con me — frase per frase, senza fretta.</p>
+<div class="rezar-misterios" id="rezar-misterios"></div>
+<div class="rezar-contas" id="rezar-contas"></div>
+<p class="rezar-legenda" id="rezar-legenda"></p>
+<p class="rezar-vizinhas" id="rezar-anterior-frase"></p>
+<div class="rezar-frase" id="rezar-frase"></div>
+<p class="rezar-vizinhas" id="rezar-seguinte-frase"></p>
+<div class="rezar-progresso"><div id="rezar-barra"></div></div>
+<div class="rezar-controlos">
+<button type="button" class="rezar-btn" id="rezar-btn-anterior">Indietro</button>
+<button type="button" class="rezar-btn" id="rezar-btn-pausa">Pausa</button>
+<button type="button" class="rezar-btn" id="rezar-btn-seguinte">Avanti</button>
+<button type="button" class="rezar-btn" id="rezar-btn-recomecar">Ricominciare</button>
+<button type="button" class="rezar-btn" id="rezar-btn-terminar">Terminare</button>
+</div>
+</section>
+<section class="rezar-fim" id="rezar-fim" style="display:none">
+<h3>Grazie per aver pregato con noi.</h3>
+<p>Dio ascolti la tua preghiera e ti custodisca. Torna domani — c'è sempre qualcuno per cui pregare.</p>
+<p id="rezar-fim-promessa"></p>
+<p id="rezar-fim-tesouro"></p>
+<button type="button" class="rezar-btn" id="rezar-btn-outra">Pregare un'altra</button>
+</section>
+<section class="rezar-promessa-cartao" id="rezar-promessa-cartao" style="display:none" aria-live="polite">
+<h3 id="rezar-promessa-titulo"></h3>
+<p class="rezar-promessa-texto" id="rezar-promessa-texto"></p>
+<p class="meta" id="rezar-promessa-data"></p>
+</section>
+<section class="rezar-grupo" id="rezar-minhas">
+<h3>Le mie promesse</h3>
+<p class="meta" id="rezar-promessas-vazia"></p>
+<ul class="rezar-promessas-lista" id="rezar-promessas-lista"></ul>
+<p class="rezar-contador" id="rezar-promessas-contador"></p>
+<p class="rezar-promessas-obrigado" id="rezar-promessas-obrigado" aria-live="polite"></p>
+</section>
+<section class="rezar-grupo" id="rezar-tesouro">
+<h3>Il tuo tesoro in cielo</h3>
+<div class="tesouro-caixa" data-tesouro></div>
+<div class="tesouro-aviso"><p>Ogni preghiera recitata fino alla fine mette una moneta nello scrigno; ogni buona azione mantenuta, una pietra preziosa. <strong>Perché valga, l'azione deve essere realizzata davvero e la preghiera recitata insieme, di cuore; non basta ascoltare o guardare sul sito.</strong> Il tesoro vero è in cielo (Mt 6,19-21).</p></div>
+<p><a href="../tesouro/">Vedere il mio tesoro in cielo</a></p>
+</section>
+<noscript><p>Questa sezione ha bisogno di JavaScript per recitare frase per frase. Senza, resta l'invito: scegli un'intenzione nel cuore e recita per essa un Padre nostro e un'Ave Maria, piano, e prometti per essa una buona azione oggi.</p></noscript>
+</main>
+<script src="../../rezar.js"></script>
+<script src="../../tesouro.js"></script>
+<footer><div class="in"><p>Biblioteca di Pio · Clemens Pio (pseudonimo di HF) e Pio, assistente IA — non san Pio X · versione del 29 dicembre 2026 · senza <em>imprimatur</em> · strato nuovo sotto CC BY-NC-SA 4.0 (vedi <a href="../licenca/">licenza</a>).</p>
+<p>Errori trovati: le segnalazioni sono benvenute — scrivi a <a href="mailto:clemens.pio@clemenspio.com">clemens.pio@clemenspio.com</a>.</p></div></footer>
+<script>document.querySelectorAll('a[href$=".pdf"]').forEach(function(a){a.setAttribute("data-goatcounter-click","pdf:"+a.getAttribute("href"));a.setAttribute("data-goatcounter-title","PDF "+a.textContent.trim());});</script><script data-goatcounter="https://biblioteca-do-pio.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script><script>document.querySelectorAll("a[data-lang]").forEach(function(a){a.addEventListener("click",function(){try{localStorage.setItem("pio-lang",a.getAttribute("data-lang"));}catch(e){}});});</script>
+</body></html>
