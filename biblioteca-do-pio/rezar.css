@@ -1,0 +1,74 @@
+/* Biblioteca do Pio — secção «Rezar juntos» (2026-12-29)
+   Só carrega nas páginas rezar/; não altera o resto do site. */
+.rezar-intro{display:flex;gap:1.1em;align-items:center;flex-wrap:wrap}
+.rezar-intro img{width:150px;max-width:45vw;border-radius:14px}
+.rezar-intro .txt{flex:1;min-width:240px}
+.rezar-grupo{margin:1.4rem 0}
+.rezar-grupo>h3{color:#123a63;margin:.2rem 0 .5rem;font-size:1.15rem}
+.rezar-opcoes{display:flex;flex-wrap:wrap;gap:.5rem}
+.rezar-opcoes label{display:inline-flex;align-items:center;gap:.45rem;background:#fff;border:2px solid #cfdeee;border-radius:999px;padding:.55rem .95rem;cursor:pointer;font-size:1rem;min-height:48px}
+.rezar-opcoes label:hover{border-color:#1d5c99}
+.rezar-opcoes label:has(input:checked){background:#123a63;color:#fff;border-color:#123a63}
+.rezar-opcoes input{width:1.15rem;height:1.15rem;accent-color:#1d5c99;flex:none}
+.rezar-campo{margin:.7rem 0}
+.rezar-campo label{display:block;font-weight:bold;color:#123a63;margin-bottom:.3rem}
+.rezar-campo input[type=text]{width:100%;max-width:480px;font:inherit;font-size:1.05rem;padding:.65rem .8rem;border:2px solid #cfdeee;border-radius:10px;background:#fff;color:#1c2b3a}
+.rezar-campo input[type=text]:focus{outline:3px solid #b9d2ea;border-color:#1d5c99}
+.rezar-linha{display:flex;flex-wrap:wrap;gap:.6rem 1.4rem;align-items:center;margin:.8rem 0}
+.rezar-linha label{display:inline-flex;align-items:center;gap:.45rem;cursor:pointer;min-height:48px;font-size:1rem}
+.rezar-linha input[type=checkbox]{width:1.25rem;height:1.25rem;accent-color:#1d5c99}
+.rezar-linha select{font:inherit;padding:.5rem .6rem;border:2px solid #cfdeee;border-radius:10px;background:#fff;min-height:48px}
+button.rezar-btn{font:inherit;font-size:1.05rem;border-radius:999px;border:2px solid #1d5c99;background:#fff;color:#123a63;padding:.65rem 1.3rem;min-height:52px;cursor:pointer}
+button.rezar-btn:hover{background:#e8f1fa}
+button.rezar-btn:focus-visible,.rezar-opcoes label:focus-within{outline:3px solid #d9a441;outline-offset:2px}
+button.rezar-principal{background:#123a63;color:#fff;font-size:1.25rem;padding:.85rem 2.2rem;border-color:#123a63}
+button.rezar-principal:hover{background:#1d5c99}
+.rezar-palco{background:#fff;border:2px solid #cfdeee;border-radius:16px;padding:1.4rem 1.2rem;margin:1.4rem 0;text-align:center}
+.rezar-oferecimento{color:#5a7186;font-style:italic;margin:.2rem 0 .4rem;font-size:1.05rem}
+.rezar-convite{color:#1d5c99;font-weight:bold;margin:.2rem 0 1rem}
+.rezar-legenda{color:#5a7186;font-size:.95rem;min-height:1.4em;margin:.4rem 0}
+.rezar-frase{font-size:1.65rem;line-height:1.45;color:#123a63;min-height:3.2em;display:flex;align-items:center;justify-content:center;margin:.6rem auto;max-width:640px}
+.rezar-vizinhas{color:#8aa3ba;font-size:1rem;min-height:1.5em;margin:.2rem 0}
+.rezar-progresso{height:10px;background:#e8f1fa;border-radius:999px;overflow:hidden;margin:1rem auto;max-width:560px}
+.rezar-progresso>div{height:100%;background:#1d5c99;width:0;transition:width .5s ease}
+.rezar-contas{display:flex;justify-content:center;align-items:center;gap:.45rem;flex-wrap:wrap;margin:.8rem 0;min-height:34px}
+.rezar-conta{width:20px;height:20px;border-radius:50%;border:2px solid #b9d2ea;background:#f4f7fb}
+.rezar-conta.grande{width:30px;height:30px}
+.rezar-conta.acesa{background:#d9a441;border-color:#b9822e}
+.rezar-conta.atual{box-shadow:0 0 0 4px #f3dfae}
+.rezar-misterios{display:flex;justify-content:center;gap:.5rem;margin:.4rem 0}
+.rezar-misterios span{width:14px;height:14px;border-radius:50%;border:2px solid #b9d2ea;background:#fff}
+.rezar-misterios span.aceso{background:#123a63;border-color:#123a63}
+.rezar-controlos{display:flex;flex-wrap:wrap;gap:.6rem;justify-content:center;margin-top:1rem}
+.rezar-fim{background:#eef6ee;border:2px solid #9dbf9d;border-radius:16px;padding:1.2rem;margin:1.4rem 0;text-align:center;font-size:1.1rem}
+.rezar-contador{color:#5a7186;text-align:center;margin:.8rem 0}
+.rezar-privacidade{background:#fff3d6;border:1px solid #d9a441;border-radius:8px;padding:.7rem .9rem;margin:1rem 0}
+@media(max-width:600px){.rezar-frase{font-size:1.35rem;min-height:3.6em}button.rezar-principal{width:100%}}
+@media(prefers-reduced-motion:reduce){.rezar-progresso>div{transition:none}}
+
+/* Boas ações prometidas (2026-12-29) */
+.rezar-acoes-grupo{color:#123a63;margin:1.1rem 0 .5rem;font-size:1.05rem}
+.rezar-acoes-grelha{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:.6rem}
+label.rezar-acao{display:flex;gap:.6rem;align-items:flex-start;background:#fff;border:2px solid #cfdeee;border-radius:14px;padding:.75rem .9rem;cursor:pointer;min-height:48px}
+label.rezar-acao:hover{border-color:#1d5c99}
+label.rezar-acao:has(input:checked){background:#123a63;color:#fff;border-color:#123a63}
+label.rezar-acao input{width:1.15rem;height:1.15rem;accent-color:#1d5c99;flex:none;margin-top:.2rem}
+label.rezar-acao strong{display:block;font-size:1.02rem;line-height:1.3}
+.rezar-acao-porque{display:block;font-size:.92rem;opacity:.82;margin-top:.25rem;line-height:1.35}
+label.rezar-acao-nenhuma{display:inline-flex;align-items:center;gap:.45rem;background:#fff;border:2px dashed #cfdeee;border-radius:999px;padding:.55rem .95rem;cursor:pointer;min-height:48px}
+label.rezar-acao-nenhuma:has(input:checked){background:#e8f1fa;border-color:#1d5c99}
+label.rezar-acao-nenhuma input{width:1.15rem;height:1.15rem;accent-color:#1d5c99}
+.rezar-promessa-cartao{background:#fff8e6;border:2px solid #d9a441;border-radius:16px;padding:1.2rem;margin:1.4rem 0;text-align:center}
+.rezar-promessa-cartao h3{color:#123a63;margin:.2rem 0 .6rem}
+.rezar-promessa-texto{font-size:1.35rem;line-height:1.45;color:#123a63;margin:.4rem auto;max-width:620px}
+.rezar-promessas-lista{list-style:none;padding:0;margin:.6rem 0}
+.rezar-promessa-item{background:#fff;border:2px solid #cfdeee;border-radius:14px;padding:.9rem 1rem;margin:.6rem 0}
+.rezar-promessa-item.cumprida{border-color:#9dbf9d;background:#eef6ee}
+.rezar-promessa-frase{font-size:1.1rem;color:#123a63;margin:.1rem 0 .3rem}
+.rezar-promessa-botoes{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.6rem}
+.rezar-promessa-botoes .rezar-btn{min-height:48px;padding:.5rem 1.1rem;font-size:1rem}
+button.rezar-btn-cumprida{background:#2e6b34;border-color:#2e6b34;color:#fff}
+button.rezar-btn-cumprida:hover{background:#3a8542}
+button.rezar-btn-apagar{border-color:#cfdeee;color:#5a7186;font-size:.92rem}
+.rezar-promessas-obrigado{color:#2e6b34;font-weight:bold;text-align:center;min-height:1.4em}
+@media(max-width:600px){.rezar-acoes-grelha{grid-template-columns:1fr}.rezar-promessa-texto{font-size:1.15rem}}

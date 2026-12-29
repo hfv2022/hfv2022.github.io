@@ -1,0 +1,56 @@
+/* Biblioteca do Pio — secção «Preparar a confissão» (2026-12-29)
+   Só carrega nas páginas confissao/; não altera o resto do site. */
+.conf-intro{display:flex;gap:1.1em;align-items:center;flex-wrap:wrap}
+.conf-intro img{width:150px;max-width:45vw;border-radius:14px}
+.conf-intro .txt{flex:1;min-width:240px}
+.conf-privacidade{background:#fff3d6;border:2px solid #d9a441;border-radius:10px;padding:.8rem 1rem;margin:1rem 0}
+.conf-aviso{background:#eef6ee;border:2px solid #9dbf9d;border-radius:10px;padding:.8rem 1rem;margin:1rem 0}
+button.conf-btn{font:inherit;font-size:1.05rem;border-radius:999px;border:2px solid #1d5c99;background:#fff;color:#123a63;padding:.65rem 1.3rem;min-height:52px;cursor:pointer}
+button.conf-btn:hover{background:#e8f1fa}
+button.conf-btn:focus-visible{outline:3px solid #d9a441;outline-offset:2px}
+button.conf-principal{background:#123a63;color:#fff;font-size:1.2rem;padding:.85rem 2rem;border-color:#123a63}
+button.conf-principal:hover{background:#1d5c99}
+button.conf-apagar{background:#8c2b2b;border-color:#8c2b2b;color:#fff;font-weight:bold}
+button.conf-apagar:hover{background:#a83a3a}
+.conf-topo{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin:1rem 0}
+.conf-passos{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.2rem 0}
+.conf-passos button{font:inherit;border-radius:999px;border:2px solid #cfdeee;background:#fff;color:#123a63;padding:.55rem 1rem;min-height:48px;cursor:pointer;font-size:1rem}
+.conf-passos button.atual{background:#123a63;color:#fff;border-color:#123a63;font-weight:bold}
+.conf-passo{background:#fff;border:2px solid #cfdeee;border-radius:16px;padding:1.2rem;margin:1.2rem 0}
+.conf-passo>h3{color:#123a63;margin:.1rem 0 .7rem;font-size:1.3rem}
+.conf-oracao{font-size:1.2rem;line-height:1.6;color:#123a63;background:#f4f7fb;border-radius:12px;padding:1rem 1.1rem;margin:.8rem 0}
+.conf-campo{margin:.8rem 0}
+.conf-campo label{display:block;font-weight:bold;color:#123a63;margin-bottom:.3rem}
+.conf-campo input[type=text]{width:100%;max-width:480px;font:inherit;font-size:1.05rem;padding:.65rem .8rem;border:2px solid #cfdeee;border-radius:10px;background:#fff;color:#1c2b3a}
+.conf-campo input[type=text]:focus{outline:3px solid #b9d2ea;border-color:#1d5c99}
+.conf-progresso{height:10px;background:#e8f1fa;border-radius:999px;overflow:hidden;margin:.6rem 0}
+.conf-progresso>div{height:100%;background:#1d5c99;width:0;transition:width .4s ease}
+.conf-grupo{margin:1.3rem 0}
+.conf-grupo>h4{color:#123a63;font-size:1.12rem;margin:.2rem 0 .5rem;border-bottom:1px solid #cfdeee;padding-bottom:.25rem}
+.conf-pergunta{padding:.65rem .2rem;border-bottom:1px dotted #cfdeee}
+.conf-pergunta p{margin:.1rem 0 .45rem;font-size:1.05rem}
+.conf-respostas{display:flex;flex-wrap:wrap;gap:.45rem;align-items:center}
+.conf-respostas label{display:inline-flex;align-items:center;gap:.4rem;background:#fff;border:2px solid #cfdeee;border-radius:999px;padding:.45rem .9rem;cursor:pointer;min-height:44px;font-size:1rem}
+.conf-respostas label:hover{border-color:#1d5c99}
+.conf-respostas label:has(input:checked){background:#123a63;color:#fff;border-color:#123a63}
+.conf-respostas label.sim:has(input:checked){background:#8c2b2b;border-color:#8c2b2b}
+.conf-respostas input{width:1.1rem;height:1.1rem;accent-color:#1d5c99}
+.conf-numero{display:none;align-items:center;gap:.4rem;color:#5a7186;font-size:.95rem}
+.conf-numero input{width:7.5rem;font:inherit;padding:.45rem .6rem;border:2px solid #cfdeee;border-radius:10px;background:#fff;color:#1c2b3a;min-height:44px}
+.conf-frase{font-size:1.5rem;line-height:1.5;color:#123a63;min-height:3em;display:flex;align-items:center;justify-content:center;text-align:center;margin:.8rem auto;max-width:620px}
+.conf-controlos{display:flex;flex-wrap:wrap;gap:.6rem;justify-content:center;margin-top:1rem}
+.conf-opcoes{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:.6rem;margin:.8rem 0}
+.conf-opcoes label{display:flex;gap:.6rem;align-items:flex-start;background:#fff;border:2px solid #cfdeee;border-radius:14px;padding:.75rem .9rem;cursor:pointer;min-height:48px;font-size:1.02rem}
+.conf-opcoes label:hover{border-color:#1d5c99}
+.conf-opcoes label:has(input:checked){background:#123a63;color:#fff;border-color:#123a63}
+.conf-opcoes input{width:1.15rem;height:1.15rem;accent-color:#1d5c99;flex:none;margin-top:.2rem}
+.conf-resumo{background:#fff8e6;border:2px solid #d9a441;border-radius:16px;padding:1.1rem 1.2rem;margin:1.2rem 0}
+.conf-resumo h4{color:#123a63;margin:.2rem 0 .6rem;font-size:1.15rem}
+.conf-resumo ul{margin:.4rem 0;padding-left:1.3rem}
+.conf-resumo li{margin:.3rem 0;font-size:1.03rem}
+.conf-guardar{display:flex;gap:.55rem;align-items:flex-start;margin:1rem 0;cursor:pointer;font-size:1.02rem}
+.conf-guardar input{width:1.25rem;height:1.25rem;accent-color:#1d5c99;flex:none;margin-top:.15rem}
+.conf-nota{color:#5a7186;font-size:.95rem}
+@media(max-width:600px){.conf-frase{font-size:1.25rem}button.conf-principal{width:100%}.conf-opcoes{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.conf-progresso>div{transition:none}}
+@media print{header,nav,footer,.conf-topo,.conf-passos,.conf-controlos,button{display:none!important}.conf-passo{border:none}}
