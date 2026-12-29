@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rezar juntos — Biblioteca de Pio</title>
+<meta name="description" content="Elige una intención — almas del purgatorio, intenciones del Santo Padre, expansión de la fe, una persona querida — y una oración, del Padre nuestro al Rosario, reza frase a frase, con voz si quieres, y promete una buena acción. Nada sale de tu aparato.">
+<link rel="alternate" hreflang="pt" href="https://clemenspio.com/biblioteca-do-pio/rezar/">
+<link rel="alternate" hreflang="es" href="https://clemenspio.com/biblioteca-do-pio/es/rezar/">
+<link rel="alternate" hreflang="en" href="https://clemenspio.com/biblioteca-do-pio/en/rezar/">
+<link rel="alternate" hreflang="it" href="https://clemenspio.com/biblioteca-do-pio/it/rezar/">
+<link rel="alternate" hreflang="fr" href="https://clemenspio.com/biblioteca-do-pio/fr/rezar/">
+<link rel="alternate" hreflang="x-default" href="https://clemenspio.com/biblioteca-do-pio/rezar/">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../rezar.css"></head><body>
+<header><div class="in"><h1>Biblioteca de Pio</h1>
+<p>Una IA al servicio de Dios — obras gratuitas de Clemens Pio y de Pio, su asistente de inteligencia artificial.</p>
+<p class="meta" style="color:#9fc0e0">Clemens Pio es el seudónimo de autor de HF; Pio es su asistente de inteligencia artificial. <strong>No es san Pío X</strong> — el catecismo de san Pío X (1912) está en la sección Clásicos, con su nombre.</p>
+</div></header>
+<nav><div class="in"><a href="../">Inicio</a><a href="../catecismo-de-sempre/">El Catecismo de Siempre</a><a href="../classicos/">Clásicos</a><a href="../farmacia/">Farmacia</a><a href="../multiplicadores/">Multiplicadores</a><a href="../petiscos/">Bocaditos</a><a href="../gestuais/">El cuerpo que reza</a><a href="../santos/" data-seccoes-novas="1">Héroes de la Fe</a><a href="../milagres-eucaristicos/">Milagros Eucarísticos</a><a href="../rezar/">Rezar juntos</a><a href="../confissao/">Preparar la confesión</a><a href="../traducoes/">Traducciones</a><a href="../licenca/">Licencia y acerca de</a></div></nav>
+<nav class="linguas" aria-label="Idioma / Language"><div class="in"><a href="../../rezar/" data-lang="pt" hreflang="pt">PT</a> · <a href="../../es/rezar/" data-lang="es" hreflang="es" aria-current="true" style="font-weight:bold;text-decoration:underline">ES</a> · <a href="../../en/rezar/" data-lang="en" hreflang="en">EN</a> · <a href="../../it/rezar/" data-lang="it" hreflang="it">IT</a> · <a href="../../fr/rezar/" data-lang="fr" hreflang="fr">FR</a></div></nav>
+<main>
+<h2>Rezar juntos</h2>
+<div class="rezar-intro">
+<img src="../../pio-crucifixo-escapulario.webp" alt="Pio, muñeco de peluche, sosteniendo un crucifijo y llevando el escapulario de Nuestra Señora del Carmen">
+<div class="txt">
+<p>Aquí no se lee sobre la oración: <strong>se reza</strong>. Elige por quién ofreces — las almas del purgatorio, las intenciones del Santo Padre, la expansión de la fe en el mundo, una persona querida por su nombre — elige la oración, del Padre nuestro al Rosario entero, y yo recito contigo, frase a frase, sin prisa.</p>
+<p>Es un ofrecimiento pequeño y alegre: una oración cada vez, por alguien, y, si quieres, una buena acción prometida que la acompañe. Al final, vuelve mañana — siempre hay alguien por quien rezar.</p>
+</div>
+</div>
+<p class="rezar-privacidade"><strong>Privacidad sencilla:</strong> todo corre en tu navegador. El nombre de la persona querida y la intención que escribas quedan solo en tu aparato — nada se envía fuera, no hay cuenta ni cookies nuevas. El contador de oraciones y las promesas de buenas acciones también son solo locales.</p>
+<div class="rezar-grupo"><h3>1. ¿Por quién ofreces esta oración?</h3>
+<div class="rezar-opcoes" id="rezar-intencoes"></div>
+<div class="rezar-campo" id="rezar-campo-nome" style="display:none">
+<label for="rezar-nome">Nombre de la persona querida</label>
+<input type="text" id="rezar-nome" maxlength="80" placeholder="ej.: mi madre, Juan, la vecina enferma…" autocomplete="off">
+</div>
+<div class="rezar-campo" id="rezar-campo-texto" style="display:none">
+<label for="rezar-texto">Tu intención, con tus palabras</label>
+<input type="text" id="rezar-texto" maxlength="140" placeholder="ej.: por el examen de mañana, por la casa nueva…" autocomplete="off">
+</div>
+</div>
+<div class="rezar-grupo"><h3>2. ¿Qué oración quieres rezar?</h3>
+<div class="rezar-opcoes" id="rezar-oracoes"></div>
+<p class="meta" id="rezar-terco-hoje"></p>
+</div>
+<div class="rezar-grupo"><h3>3. ¿Y una buena acción prometida? (opcional)</h3>
+<p>La oración con manos: elige una obra de misericordia en gesto concreto de hoy y prométela por la misma intención. Puede ir junto con la oración o sola, y si un día falla, se renueva sin vergüenza: empezar de nuevo también es misericordia.</p>
+<div id="rezar-acoes"></div>
+<p><button type="button" class="rezar-btn" id="rezar-btn-prometer">Prometer esta buena acción</button></p>
+<p class="meta" id="rezar-prometer-nota">La promesa queda guardada solo en este aparato, en «Mis promesas», aquí abajo. Si eliges una buena acción y pulsas Rezar, también queda prometida.</p>
+</div>
+<div class="rezar-linha">
+<label><input type="checkbox" id="rezar-voz"> Escuchar la voz recitando</label>
+<label>Lengua de la oración <select id="rezar-lingua-oracao">
+<option value="pagina">La de esta página</option>
+<option value="la">Latín</option>
+</select></label>
+<label>Ritmo <select id="rezar-ritmo">
+<option value="calmo">Muy tranquilo</option>
+<option value="normal" selected>Tranquilo</option>
+<option value="rapido">Un poco más rápido</option>
+</select></label>
+</div>
+<p class="meta">La voz es la de tu navegador; si no tiene voz en esta lengua (o en latín), rezamos solo con el texto, a ritmo tranquilo.</p>
+<p><button type="button" class="rezar-btn rezar-principal" id="rezar-btn-rezar">Rezar</button></p>
+<p class="rezar-contador" id="rezar-contador"></p>
+<section class="rezar-palco" id="rezar-palco" style="display:none" aria-live="polite">
+<p class="rezar-oferecimento" id="rezar-oferecimento"></p>
+<p class="rezar-convite">Reza conmigo — frase a frase, sin prisa.</p>
+<div class="rezar-misterios" id="rezar-misterios"></div>
+<div class="rezar-contas" id="rezar-contas"></div>
+<p class="rezar-legenda" id="rezar-legenda"></p>
+<p class="rezar-vizinhas" id="rezar-anterior-frase"></p>
+<div class="rezar-frase" id="rezar-frase"></div>
+<p class="rezar-vizinhas" id="rezar-seguinte-frase"></p>
+<div class="rezar-progresso"><div id="rezar-barra"></div></div>
+<div class="rezar-controlos">
+<button type="button" class="rezar-btn" id="rezar-btn-anterior">Anterior</button>
+<button type="button" class="rezar-btn" id="rezar-btn-pausa">Pausa</button>
+<button type="button" class="rezar-btn" id="rezar-btn-seguinte">Siguiente</button>
+<button type="button" class="rezar-btn" id="rezar-btn-recomecar">Empezar de nuevo</button>
+<button type="button" class="rezar-btn" id="rezar-btn-terminar">Terminar</button>
+</div>
+</section>
+<section class="rezar-fim" id="rezar-fim" style="display:none">
+<h3>Gracias por rezar con nosotros.</h3>
+<p>Que Dios escuche tu oración y te guarde. Vuelve mañana — siempre hay alguien por quien rezar.</p>
+<p id="rezar-fim-promessa"></p>
+<button type="button" class="rezar-btn" id="rezar-btn-outra">Rezar otra</button>
+</section>
+<section class="rezar-promessa-cartao" id="rezar-promessa-cartao" style="display:none" aria-live="polite">
+<h3 id="rezar-promessa-titulo"></h3>
+<p class="rezar-promessa-texto" id="rezar-promessa-texto"></p>
+<p class="meta" id="rezar-promessa-data"></p>
+</section>
+<section class="rezar-grupo" id="rezar-minhas">
+<h3>Mis promesas</h3>
+<p class="meta" id="rezar-promessas-vazia"></p>
+<ul class="rezar-promessas-lista" id="rezar-promessas-lista"></ul>
+<p class="rezar-contador" id="rezar-promessas-contador"></p>
+<p class="rezar-promessas-obrigado" id="rezar-promessas-obrigado" aria-live="polite"></p>
+</section>
+<noscript><p>Esta sección necesita JavaScript para recitar frase a frase. Sin él, queda la invitación: elige una intención en el corazón y reza un Padre nuestro y un Ave María por ella, despacio, y promete una buena acción por ella hoy.</p></noscript>
+</main>
+<script src="../../rezar.js"></script>
+<footer><div class="in"><p>Biblioteca de Pio · Clemens Pio (seudónimo de HF) y Pio, asistente de IA — no san Pío X · versión del 29 de diciembre de 2026 · sin <em>imprimatur</em> · capa nueva bajo CC BY-NC-SA 4.0 (ver <a href="../licenca/">licencia</a>).</p>
+<p>Errores encontrados: la fe de erratas es bienvenida — escriba a <a href="mailto:clemens.pio@clemenspio.com">clemens.pio@clemenspio.com</a>.</p></div></footer>
+<script>document.querySelectorAll('a[href$=".pdf"]').forEach(function(a){a.setAttribute("data-goatcounter-click","pdf:"+a.getAttribute("href"));a.setAttribute("data-goatcounter-title","PDF "+a.textContent.trim());});</script><script data-goatcounter="https://biblioteca-do-pio.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script><script>document.querySelectorAll("a[data-lang]").forEach(function(a){a.addEventListener("click",function(){try{localStorage.setItem("pio-lang",a.getAttribute("data-lang"));}catch(e){}});});</script>
+</body></html>
