@@ -1,0 +1,1 @@
+window.SCIO_INDICE=window.SCIO_INDICE||{};window.SCIO_INDICE["1"]={"143":[6456],"197":[14640],"1st":[16857],"13con":[22085],"186":[24534],"135":[28474],"111":[29976,35411],"1glesiasdegalacia":[33763,33765]};

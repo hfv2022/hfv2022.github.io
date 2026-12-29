@@ -1,0 +1,65 @@
+[
+  {
+    "descripcion": "PDF completo",
+    "origen": "/home/hatch/workspace/scio/producao/scio-biblia-inteira.pdf",
+    "destino": "",
+    "bytes": 53697103,
+    "sha256": "e83867d38fd298b8b38f3ad107dd1ac14476761b633796e62c1063fc77ec6cb4",
+    "copiado": "no",
+    "nota": "registrado; descarga completa con la versión auditada"
+  },
+  {
+    "descripcion": "Tabla maestra base TSV",
+    "origen": "/home/hatch/workspace/scio/producao/scio-acumulado.tsv",
+    "destino": "",
+    "bytes": 78952606,
+    "sha256": "71aced0d01172102206f293aed5ff87e64ec12f963525f35bc6faae4d4f4137e",
+    "copiado": "no",
+    "nota": "registrado; descarga completa con la versión auditada"
+  },
+  {
+    "descripcion": "Tabla maestra con 4.ª capa TSV",
+    "origen": "/home/hatch/workspace/scio/quarta-camada/scio-acumulado-ed4.tsv",
+    "destino": "",
+    "bytes": 94982708,
+    "sha256": "65a4bf7d9c301e49d21738468956c4a9fcb51193a6dd027223518e9d8ba5ffa0",
+    "copiado": "no",
+    "nota": "registrado; descarga completa con la versión auditada"
+  },
+  {
+    "descripcion": "SQLite base",
+    "origen": "/home/hatch/workspace/scio/producao/scio-acumulado.sqlite",
+    "destino": "",
+    "bytes": 101629952,
+    "sha256": "be1efff31106a40e9004f21fcb2568ae9fa7e27c185d09e9361a1d50cbfe2782",
+    "copiado": "no",
+    "nota": "registrado; descarga completa con la versión auditada"
+  },
+  {
+    "descripcion": "SQLite con 4.ª capa",
+    "origen": "/home/hatch/workspace/scio/quarta-camada/scio-acumulado-ed4.sqlite",
+    "destino": "",
+    "bytes": 120369152,
+    "sha256": "7a35246de42d935a5a113ce7057df069590b5fa1c95dcef65674801d233e7b46",
+    "copiado": "no",
+    "nota": "registrado; descarga completa con la versión auditada"
+  },
+  {
+    "descripcion": "Lagunas del proyecto",
+    "origen": "/home/hatch/workspace/scio/LACUNAS.md",
+    "destino": "",
+    "bytes": 3115,
+    "sha256": "2e4d9bf1920f74b2cc093664158d365498e306537a51ee8b5068e9e12f0f28c9",
+    "copiado": "no",
+    "nota": "registrado; descarga completa con la versión auditada"
+  },
+  {
+    "descripcion": "Progreso del proyecto",
+    "origen": "/home/hatch/workspace/scio/PROGRESSO.md",
+    "destino": "",
+    "bytes": 189948,
+    "sha256": "c04dd44b01a95d8cbb400ca49e1b3c23f04feb4bfd53475dd07a17f7bb5d00cc",
+    "copiado": "no",
+    "nota": "registrado; descarga completa con la versión auditada"
+  }
+]
